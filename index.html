@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Discover the Peony Veil Cream from Maison Velours, a skincare campaign by Ghinass.dev.">
+  <meta name="theme-color" content="#1a1119">
+  <title>Maison Velours | The Peony Ritual</title>
+  <link rel="stylesheet" href="./css/site.css">
+  <link rel="preload" href="./assets/frames/bloom-001.jpg" as="image">
+  <script type="module" src="./js/site.js"></script>
+</head>
+<body>
+  <a class="skip" href="#product">Skip to product</a>
+  <header class="masthead">
+    <a class="wordmark" href="#ritual" data-brand>Maison Velours</a>
+    <nav aria-label="Main navigation">
+      <a href="#ritual">The Ritual</a>
+      <a href="#product">The Cream</a>
+    </nav>
+    <button class="sound" type="button" aria-pressed="false" hidden>Sound off</button>
+  </header>
+  <main>
+    <section class="ritual" id="ritual" aria-label="The Peony Ritual">
+      <div class="stage">
+        <div class="scene" aria-hidden="true">
+          <img id="poster" src="./assets/frames/bloom-001.jpg" width="640" height="360" alt="" fetchpriority="high">
+          <canvas id="bloom" width="640" height="360" hidden></canvas>
+        </div>
+        <div class="editorial">
+          <p class="eyebrow">The Peony Ritual</p>
+          <h1 id="chapter">Beauty begins with a bloom.</h1>
+          <a class="pill" id="stage-action" href="#product">Discover the cream</a>
+        </div>
+        <div class="stage-footer">
+          <span class="scroll-cue"><span aria-hidden="true"></span> Scroll to bloom</span>
+          <div class="progress" aria-hidden="true"><i></i></div>
+          <span class="chapter-number" aria-hidden="true">01 / 05</span>
+        </div>
+        <p class="status" role="status" hidden></p>
+      </div>
+      <ol class="transcript visually-hidden" aria-label="The five chapters"></ol>
+    </section>
+    <section class="product" id="product">
+      <figure class="product-photo">
+        <img id="product-image" src="./assets/frames/bloom-145.jpg" width="640" height="360" alt="An open glass jar of whipped cream floating above a pink peony" loading="lazy">
+      </figure>
+      <div class="product-text">
+        <p class="eyebrow">Maison Velours</p>
+        <h2 id="product-name">Peony Veil Cream</h2>
+        <p id="description">A softly whipped face cream. Take a moment to warm a little between your fingertips and smooth it over clean skin.</p>
+        <a class="pill" id="purchase" hidden>Shop Now</a>
+      </div>
+    </section>
+  </main>
+  <footer class="footer"><a class="wordmark" href="#ritual" data-brand>Maison Velours</a><span>A campaign concept by Ghinass.dev</span></footer>
+</body>
+</html>
